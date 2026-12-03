@@ -119,7 +119,7 @@ export default async function handler(req, res) {
   const difficulty = ALLOWED_DIFFICULTIES.has(body.difficulty) ? body.difficulty : 'Intermediate';
   const language = ALLOWED_LANGUAGES.has(body.language) ? body.language : 'English';
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(
     apiKey
   )}`;
 
